@@ -1,7 +1,7 @@
 [build-system]
 requires=[
     "setuptools",
-    "numpy==1.26.0",
+    "numpy>=2.0.0,<3.0.0",
     "wheel"
 ]
 build-backend = "setuptools.build_meta"
